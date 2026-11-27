@@ -1,12 +1,12 @@
 SROCFG1
-c8uofMkyr7PlEfcR4SIiDzNHqIIpK/il8PiJ55eIxguF0px0+TJHM+vS34x7Uucj2lyPEr4HCfks3RL7TMlTAg==
-serial=25
+TTyHLLYm5cWc6oAsyja0LhFvDhXw1WGbC1JgbgEX7w9G9CBfPZj9ixcX7DrATI2pVtroV6sKcP2mgodAE0ovAg==
+serial=26
 expires=4102444800
 locale=22
 port=15779
-gateway=play.silkroadmobile.online
-region=Europe|play.silkroadmobile.online|
-region=Asia|asia.silkroadmobile.online|
+gateway=145.239.64.157
+region=Europe|145.239.64.157|
+region=Asia|15.235.215.82|
 relay=Asia
 pingport=16001
 download=https://egywatch.live/silkroad/
