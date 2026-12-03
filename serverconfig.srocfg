@@ -1,11 +1,11 @@
 SROCFG1
-TTyHLLYm5cWc6oAsyja0LhFvDhXw1WGbC1JgbgEX7w9G9CBfPZj9ixcX7DrATI2pVtroV6sKcP2mgodAE0ovAg==
-serial=26
+DwHMmvvXsLlit6LMyhiDWtzZVujEqkd/BdJSRsU4LdJhsnMENFqGFG+aJ+n2dLYbw+2YspREfttnxEqUpsxEDA==
+serial=27
 expires=4102444800
 locale=22
 port=15779
-gateway=145.239.64.157
-region=Europe|145.239.64.157|
+gateway=135.125.67.80
+region=Europe|135.125.67.80|
 region=Asia|15.235.215.82|
 relay=Asia
 pingport=16001
