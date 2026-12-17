@@ -1,6 +1,6 @@
 SROCFG1
-q8wn4PqZ0PdQ59QBEChWtib4+ppKfuAhk/A0nVc3bVFskt93X0HS8ZqAjXCrY4XbKSZeW34c6iDufdnd569bAA==
-serial=28
+OXNgISacXieEx6ujTDw4x1suv1kQifkvXAbO4I8ZeYnZwQykIm0tkC52A5kKkUV9x+Lh1Sqbn7BrDw+UxvIoCQ==
+serial=29
 expires=4102444800
 locale=22
 port=15779
@@ -15,3 +15,7 @@ appversion=2871
 apk=https://silkroadmobile.online/SilkroadMobile.apk
 iosversion=2871
 ios=https://silkroadmobile.online/SilkroadMobile.ipa
+pcversion=2926
+pczip=https://silkroadmobile.online/SilkroadMobile.zip
+pcsha256=631517e0480122b559d124b44f95af4c54cb6aba1e3b5f91a8c8512dd7e08cda
+pcsize=75452065
