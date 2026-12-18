@@ -1,6 +1,6 @@
 SROCFG1
-GDJK1IMS5uQyyC14eEjX/tU6jAAJr3khQymKBtGjS5PNFm71c3Iq4xbPVD7Wo7YerwG2QhSylK1y32e18wPtCw==
-serial=30
+V6IoEpDPY73hDSrzXKhW5mwr7M+38qUPcoFRwgA8ynW2RPvlIQFR7bLAOUAwg3VHQlQq2qGjfzO91zJL3uVwCA==
+serial=31
 expires=4102444800
 locale=22
 port=15779
@@ -11,11 +11,11 @@ relay=Asia
 pingport=16001
 download=https://egywatch.live/silkroad/
 download=https://faseelhd.com/silkroad/
-appversion=2926
+appversion=2927
 apk=https://silkroadmobile.online/SilkroadMobile.apk
-iosversion=2926
+iosversion=2927
 ios=https://silkroadmobile.online/SilkroadMobile.ipa
-pcversion=2926
+pcversion=2927
 pczip=https://silkroadmobile.online/SilkroadMobile.zip
-pcsha256=631517e0480122b559d124b44f95af4c54cb6aba1e3b5f91a8c8512dd7e08cda
-pcsize=75452065
+pcsha256=bc812bccd473f6cf69c63b0e1daab1252d8cbab99c12f32c268753e653c847d8
+pcsize=75455036
