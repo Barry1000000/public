@@ -1,6 +1,6 @@
 SROCFG1
-V6IoEpDPY73hDSrzXKhW5mwr7M+38qUPcoFRwgA8ynW2RPvlIQFR7bLAOUAwg3VHQlQq2qGjfzO91zJL3uVwCA==
-serial=31
+/ghXRTuaNB0qYy1qJo0R6b159009yd6mqSyrAb5A8m1qmjtKJ4luhuIkd5BEn1Qms0GfEEs+3PkqkeUKjYcEDg==
+serial=33
 expires=4102444800
 locale=22
 port=15779
@@ -19,3 +19,5 @@ pcversion=2927
 pczip=https://silkroadmobile.online/SilkroadMobile.zip
 pcsha256=bc812bccd473f6cf69c63b0e1daab1252d8cbab99c12f32c268753e653c847d8
 pcsize=75455036
+maintenance=1797810752
+discord=https://discord.gg/silkroadmobile
