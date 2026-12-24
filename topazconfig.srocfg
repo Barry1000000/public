@@ -1,0 +1,17 @@
+SROUPD1
+jqnMaHG8fQscdxi2CrKjPcbF56iQ4E9ADuLvJW5RTkpFJEn/T9nZvG32KD5dOMurtC7h5FmeYU9zpMiu0s7aDw==
+serial=2
+expires=4102444800
+app=topaz
+locale=22
+port=15779
+gateway=54.37.81.152
+download=https://egywatch.live/topaz/
+appversion=2951
+apk=https://egywatch.live/topaz/TopazMobile.apk
+apksha256=5eafa56b156e92770ad8f74f5f5191c5cae392a99c61e3e85ce17e4cd38de958
+apksize=64924173
+pcversion=2951
+pczip=https://egywatch.live/topaz/TopazMobile.zip
+pcsha256=c9e1436b419a4bfdb8eee18c4a91ba6f98644e5d154827c4b15cdec34ceed7de
+pcsize=76088842
